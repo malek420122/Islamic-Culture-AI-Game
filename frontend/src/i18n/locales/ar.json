@@ -1,0 +1,100 @@
+{
+  "common": {
+    "welcome": "مرحباً بك في لعبة الثقافة الإسلامية",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "logout": "تسجيل الخروج",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات",
+    "play": "ابدأ اللعب",
+    "score": "النتيجة",
+    "level": "المستوى",
+    "loading": "جاري التحميل..."
+  },
+  "game": {
+    "solo": "لعب فردي",
+    "duel": "مبارزة",
+    "cooperative": "تعاوني",
+    "tournament": "بطولة",
+    "correct": "إجابة صحيحة! 🎉",
+    "incorrect": "إجابة خاطئة",
+    "timeUp": "انتهى الوقت!",
+    "nextQuestion": "السؤال التالي",
+    "gameOver": "انتهت اللعبة",
+    "yourScore": "نتيجتك",
+    "streak": "سلسلة",
+    "speedBonus": "مكافأة السرعة"
+  },
+  "categories": {
+    "history": "التاريخ الإسلامي",
+    "prophets": "قصص الأنبياء",
+    "heritage": "التراث والحضارة",
+    "sciences": "العلوم الإسلامية",
+    "geography": "الجغرافيا"
+  },
+  "levels": {
+    "student": "طالب",
+    "connoisseur": "عارف",
+    "scholar": "عالِم",
+    "savant": "حكيم"
+  },
+  "difficulty": {
+    "easy": "سهل",
+    "medium": "متوسط",
+    "hard": "صعب",
+    "expert": "خبير"
+  },
+  "home": {
+    "traveler": "مسافر",
+    "rank": "الرتبة",
+    "gameModes": "أنماط اللعب",
+    "dailyChallenge": "تحدي اليوم",
+    "goldenAge": "العصر الذهبي للإسلام",
+    "goldenAgeDesc": "اكتشف الإنجازات من سمرقند إلى قرطبة. 15 سؤالاً، نقاط مضاعفة!",
+    "startChallenge": "ابدأ التحدي",
+    "categories": "الفئات",
+    "soloDesc": "اختبر معلوماتك",
+    "duelDesc": "تحدَّ صديقاً",
+    "coopDesc": "تعلموا معاً",
+    "tournamentDesc": "تنافس من أجل المجد",
+    "quickPlay": "ابدأ الآن",
+    "dayStreak": "أيام متتالية",
+    "keepGoing": "حافظ على الشعلة!",
+    "questions": "أسئلة"
+  },
+  "quiz": {
+    "loading": "...جاري تحضير الحكمة",
+    "error": "عذراً، حدث خطأ.",
+    "back": "رجوع",
+    "progress": "السؤال {{current}} من {{total}}",
+    "correctAnswer": "✦ ما شاء الله!",
+    "tryAgain": "✦ حاول مرة أخرى!"
+  },
+  "duel": {
+    "title": "وضع المبارزة",
+    "subtitle": "تحدَّ أصدقاءك أو الذكاء الاصطناعي",
+    "vsBot": "ضد البوت",
+    "createRoom": "إنشاء",
+    "joinRoom": "انضمام",
+    "you": "أنت",
+    "botDifficulty": "مستوى البوت",
+    "chooseCategory": "اختر فئة",
+    "chooseDifficulty": "اختر الصعوبة",
+    "startDuel": "ابدأ المبارزة",
+    "createRoomDesc": "أنشئ غرفة وادعُ صديقاً للعب معك",
+    "generateCode": "توليد كود الغرفة",
+    "waitingForPlayer": "في انتظار لاعب...",
+    "roomCode": "كود الغرفة",
+    "shareHint": "شارك هذا الكود مع صديقك",
+    "shareCode": "مشاركة الكود",
+    "joinMessage": "انضم إلى مبارزتي في الثقافة الإسلامية! الكود",
+    "joinRoomDesc": "أدخل كود الغرفة الذي شاركه صديقك",
+    "enterCode": "أدخل كود الغرفة",
+    "joinGame": "انضم للعبة",
+    "victory": "فوز!",
+    "defeat": "هزيمة",
+    "draw": "تعادل!",
+    "yourScore": "نتيجتك",
+    "opponentScore": "الخصم"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "common": {
+    "welcome": "Welcome to the Islamic Culture Game",
+    "login": "Log In",
+    "register": "Sign Up",
+    "logout": "Log Out",
+    "profile": "Profile",
+    "settings": "Settings",
+    "play": "Play",
+    "score": "Score",
+    "level": "Level",
+    "loading": "Loading..."
+  },
+  "game": {
+    "solo": "Solo",
+    "duel": "Duel",
+    "cooperative": "Cooperative",
+    "tournament": "Tournament",
+    "correct": "Correct answer! 🎉",
+    "incorrect": "Wrong answer",
+    "timeUp": "Time's up!",
+    "nextQuestion": "Next Question",
+    "gameOver": "Game Over",
+    "yourScore": "Your Score",
+    "streak": "Streak",
+    "speedBonus": "Speed Bonus"
+  },
+  "categories": {
+    "history": "Islamic History",
+    "prophets": "Stories of Prophets",
+    "heritage": "Heritage & Civilization",
+    "sciences": "Islamic Sciences",
+    "geography": "Geography"
+  },
+  "levels": {
+    "student": "Student",
+    "connoisseur": "Connoisseur",
+    "scholar": "Scholar",
+    "savant": "Savant"
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "expert": "Expert"
+  },
+  "home": {
+    "traveler": "Traveler",
+    "rank": "RANK",
+    "gameModes": "GAME MODES",
+    "dailyChallenge": "DAILY CHALLENGE",
+    "goldenAge": "The Golden Age of Islam",
+    "goldenAgeDesc": "Explore discoveries from Samarkand to Córdoba. 15 questions, double XP!",
+    "startChallenge": "START THE CHALLENGE",
+    "categories": "CATEGORIES",
+    "soloDesc": "Test your knowledge",
+    "duelDesc": "Challenge a friend",
+    "coopDesc": "Learn together",
+    "tournamentDesc": "Compete for glory",
+    "quickPlay": "QUICK PLAY",
+    "dayStreak": "day streak",
+    "keepGoing": "Keep the flame alive!",
+    "questions": "questions"
+  },
+  "quiz": {
+    "loading": "PREPARING WISDOM...",
+    "error": "Sorry, an error occurred.",
+    "back": "BACK",
+    "progress": "Question {{current}} of {{total}}",
+    "correctAnswer": "✦ MA SHA ALLAH!",
+    "tryAgain": "✦ TRY AGAIN!"
+  },
+  "duel": {
+    "title": "Duel Mode",
+    "subtitle": "Challenge your friends or the AI",
+    "vsBot": "vs Bot",
+    "createRoom": "Create",
+    "joinRoom": "Join",
+    "you": "You",
+    "botDifficulty": "Bot difficulty",
+    "chooseCategory": "CHOOSE A CATEGORY",
+    "chooseDifficulty": "CHOOSE DIFFICULTY",
+    "startDuel": "START DUEL",
+    "createRoomDesc": "Create a room and invite a friend to play with you",
+    "generateCode": "GENERATE ROOM CODE",
+    "waitingForPlayer": "Waiting for a player...",
+    "roomCode": "ROOM CODE",
+    "shareHint": "Share this code with your friend",
+    "shareCode": "SHARE CODE",
+    "joinMessage": "Join my Islamic Culture duel! Code",
+    "joinRoomDesc": "Enter the room code shared by your friend",
+    "enterCode": "ENTER ROOM CODE",
+    "joinGame": "JOIN GAME",
+    "victory": "VICTORY!",
+    "defeat": "DEFEAT",
+    "draw": "DRAW!",
+    "yourScore": "Your Score",
+    "opponentScore": "Opponent"
+  }
+}

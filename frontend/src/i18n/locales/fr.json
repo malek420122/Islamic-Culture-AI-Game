@@ -1,0 +1,100 @@
+{
+  "common": {
+    "welcome": "Bienvenue dans le Jeu de Culture Islamique",
+    "login": "Se connecter",
+    "register": "S'inscrire",
+    "logout": "Se déconnecter",
+    "profile": "Profil",
+    "settings": "Paramètres",
+    "play": "Jouer",
+    "score": "Score",
+    "level": "Niveau",
+    "loading": "Chargement..."
+  },
+  "game": {
+    "solo": "Solo",
+    "duel": "Duel",
+    "cooperative": "Coopératif",
+    "tournament": "Tournoi",
+    "correct": "Bonne réponse ! 🎉",
+    "incorrect": "Mauvaise réponse",
+    "timeUp": "Temps écoulé !",
+    "nextQuestion": "Question suivante",
+    "gameOver": "Partie terminée",
+    "yourScore": "Votre score",
+    "streak": "Série",
+    "speedBonus": "Bonus de vitesse"
+  },
+  "categories": {
+    "history": "Histoire islamique",
+    "prophets": "Histoires des prophètes",
+    "heritage": "Patrimoine et civilisation",
+    "sciences": "Sciences islamiques",
+    "geography": "Géographie"
+  },
+  "levels": {
+    "student": "Étudiant",
+    "connoisseur": "Connaisseur",
+    "scholar": "Érudit",
+    "savant": "Savant"
+  },
+  "difficulty": {
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "expert": "Expert"
+  },
+  "home": {
+    "traveler": "Voyageur",
+    "rank": "RANG",
+    "gameModes": "MODES DE JEU",
+    "dailyChallenge": "DÉFI DU JOUR",
+    "goldenAge": "L'Âge d'Or de l'Islam",
+    "goldenAgeDesc": "Explorez les découvertes de Samarcande à Cordoue. 15 questions, double XP !",
+    "startChallenge": "COMMENCER LE DÉFI",
+    "categories": "CATÉGORIES",
+    "soloDesc": "Testez vos connaissances",
+    "duelDesc": "Défiez un ami",
+    "coopDesc": "Apprenez ensemble",
+    "tournamentDesc": "Rivalisez pour la gloire",
+    "quickPlay": "JOUER MAINTENANT",
+    "dayStreak": "jours de suite",
+    "keepGoing": "Gardez la flamme allumée !",
+    "questions": "questions"
+  },
+  "quiz": {
+    "loading": "SAGESSE EN PRÉPARATION...",
+    "error": "Désolé, une erreur est survenue.",
+    "back": "RETOUR",
+    "progress": "Question {{current}} de {{total}}",
+    "correctAnswer": "✦ MA SHA ALLAH !",
+    "tryAgain": "✦ RÉESSAYE !"
+  },
+  "duel": {
+    "title": "Mode Duel",
+    "subtitle": "Défiez vos amis ou l'IA",
+    "vsBot": "vs Bot",
+    "createRoom": "Créer",
+    "joinRoom": "Rejoindre",
+    "you": "Vous",
+    "botDifficulty": "Difficulté du bot",
+    "chooseCategory": "CHOISIR UNE CATÉGORIE",
+    "chooseDifficulty": "CHOISIR LA DIFFICULTÉ",
+    "startDuel": "COMMENCER LE DUEL",
+    "createRoomDesc": "Créez un salon et invitez un ami à jouer avec vous",
+    "generateCode": "GÉNÉRER UN CODE",
+    "waitingForPlayer": "En attente d'un joueur...",
+    "roomCode": "CODE DU SALON",
+    "shareHint": "Partagez ce code avec votre ami",
+    "shareCode": "PARTAGER LE CODE",
+    "joinMessage": "Rejoins mon duel de culture islamique ! Code",
+    "joinRoomDesc": "Entrez le code du salon partagé par votre ami",
+    "enterCode": "ENTRER LE CODE",
+    "joinGame": "REJOINDRE LA PARTIE",
+    "victory": "VICTOIRE !",
+    "defeat": "DÉFAITE",
+    "draw": "ÉGALITÉ !",
+    "yourScore": "Votre score",
+    "opponentScore": "Adversaire"
+  }
+}
