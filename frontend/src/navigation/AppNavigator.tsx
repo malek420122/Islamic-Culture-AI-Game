@@ -18,6 +18,7 @@ import ResultsScreen from '../screens/ResultsScreen';
 import ProfileScreen from '../screens/ProfileScreen';
 import LeaderboardScreen from '../screens/LeaderboardScreen';
 import SettingsScreen from '../screens/SettingsScreen';
+import ChatbotScreen from '../screens/ChatbotScreen';
 
 const RootStack = createNativeStackNavigator<RootStackParamList>();
 const GameStackNav = createNativeStackNavigator<GameStackParamList>();
@@ -126,6 +127,14 @@ function MainTabs(): React.JSX.Element {
         options={{
           tabBarLabel: t('common.profile'),
           tabBarIcon: ({ focused }) => <TabIcon emoji="👤" focused={focused} />,
+        }}
+      />
+      <MainTab.Screen
+        name="Chatbot"
+        component={ChatbotScreen}
+        options={{
+          tabBarLabel: t('chatbot.title'),
+          tabBarIcon: ({ focused }) => <TabIcon emoji="🤖" focused={focused} />,
         }}
       />
     </MainTab.Navigator>

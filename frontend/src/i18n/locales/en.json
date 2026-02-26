@@ -96,5 +96,25 @@
     "draw": "DRAW!",
     "yourScore": "Your Score",
     "opponentScore": "Opponent"
+  },
+  "chatbot": {
+    "title": "Smart Assistant",
+    "subtitle": "Ask me anything about Quran, Hadith, and Islamic teachings",
+    "welcome": "Assalamu Alaikum! I'm your Islamic knowledge assistant. How can I help you today?",
+    "placeholder": "Type your question here...",
+    "typing": "AI is typing...",
+    "error": "Sorry, I encountered an error. Please try again.",
+    "responses": {
+      "quran_reading": "The Quran is the holy book of Islam, revealed to Prophet Muhammad (PBUH). It's recommended to read with proper pronunciation (tajweed) and understanding. Start with short chapters like Al-Fatiha and gradually progress.",
+      "quran_memorization": "Memorizing the Quran (Hifz) is a noble act. Begin with small portions, repeat regularly, and understand the meaning. Many start with Juz Amma (30th part) as it contains shorter chapters.",
+      "quran_general": "The Quran consists of 114 chapters (surahs) revealed over 23 years. It's divided into 30 parts (juz) and 604 verses (ayat). It covers guidance for all aspects of life.",
+      "hadith_sahih": "Sahih Hadith are authentic sayings of Prophet Muhammad (PBUH). The most authentic collections are Sahih Bukhari and Sahih Muslim. These provide detailed explanations of Quranic teachings and Islamic practices.",
+      "hadith_general": "Hadith are the recorded sayings and actions of Prophet Muhammad (PBUH). They complement the Quran by providing practical examples of how to implement Islamic teachings in daily life.",
+      "prayer": "Prayer (Salah) is performed five times daily: Fajr (dawn), Dhuhr (noon), Asr (afternoon), Maghrib (sunset), and Isha (night). Each prayer has specific rakats and recitations. It's the second pillar of Islam.",
+      "fasting": "Fasting (Sawm) during Ramadan is the third pillar of Islam. Muslims abstain from food, drink, and physical needs from dawn to sunset. It teaches self-discipline, empathy, and spiritual growth.",
+      "zakat": "Zakat is the obligatory charity (2.5% of accumulated wealth) given to the needy. It's the third pillar of Islam and purifies wealth while helping the community. It's calculated annually on savings, gold, silver, and business assets.",
+      "hajj": "Hajj is the pilgrimage to Mecca, required once in a lifetime for those who are physically and financially able. It occurs during Dhul Hijjah and includes rituals like Tawaf, Sa'i, and standing at Arafat.",
+      "general": "I can help you with questions about Islamic beliefs, practices, history, and teachings. Feel free to ask about specific topics like prayer, fasting, charity, or any aspect of Islamic knowledge."
+    }
   }
 }

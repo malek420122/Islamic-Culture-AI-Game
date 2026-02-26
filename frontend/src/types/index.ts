@@ -88,6 +88,7 @@ export type MainTabParamList = {
   Game: undefined;
   Leaderboard: undefined;
   Profile: undefined;
+  Chatbot: undefined;
 };
 
 export type GameStackParamList = {

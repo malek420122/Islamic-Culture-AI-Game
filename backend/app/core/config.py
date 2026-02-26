@@ -22,6 +22,11 @@ class Settings(BaseSettings):
     CORS_ORIGINS: list[str] = ["*"]
 
     AI_MODEL_NAME: str = "gpt-4"
+    OPENAI_API_KEY: str = ""  # Set via environment variable
+
+    # Firebase configuration
+    FIREBASE_PROJECT_ID: str = "islamic-culture-game"
+    FIREBASE_CREDENTIALS: str = ""  # Path to service account JSON file
 
     model_config = {"env_file": ".env"}
 

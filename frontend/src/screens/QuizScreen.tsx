@@ -260,7 +260,7 @@ export default function QuizScreen({ navigation, route }: Props): React.JSX.Elem
 
     try {
       const timeTaken = 15 - timeLeft;
-      const result = await api.submitAnswer(currentQuestion.id, optionId, timeTaken);
+      const result = await api.submitAnswer(currentQuestion.id, optionId);
 
       setLastFeedback(result);
       setShowFeedback(true);
