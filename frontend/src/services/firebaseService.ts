@@ -16,12 +16,12 @@ import { getFirestore, doc, setDoc, getDoc, updateDoc } from 'firebase/firestore
 
 // Firebase configuration - replace with your config
 const firebaseConfig = {
-  apiKey: "your-api-key",
-  authDomain: "islamic-culture-game.firebaseapp.com",
-  projectId: "islamic-culture-game",
-  storageBucket: "islamic-culture-game.appspot.com",
-  messagingSenderId: "your-sender-id",
-  appId: "your-app-id"
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY || "your-api-key",
+  authDomain: process.env.REACT_APP_FIREBASE_AUTH_DOMAIN || "islamic-culture-game.firebaseapp.com",
+  projectId: process.env.REACT_APP_FIREBASE_PROJECT_ID || "islamic-culture-game",
+  storageBucket: process.env.REACT_APP_FIREBASE_STORAGE_BUCKET || "islamic-culture-game.appspot.com",
+  messagingSenderId: process.env.REACT_APP_FIREBASE_MESSAGING_SENDER_ID || "your-sender-id",
+  appId: process.env.REACT_APP_FIREBASE_APP_ID || "your-app-id"
 };
 
 // Initialize Firebase

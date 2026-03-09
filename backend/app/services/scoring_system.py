@@ -20,6 +20,14 @@ class AchievementType(Enum):
     KNOWLEDGE_MASTER = "knowledge_master"
     SOCIAL_BUTTERFLY = "social_butterfly"
     DEDICATED_LEARNER = "dedicated_learner"
+    CATEGORY_EXPERT = "category_expert"
+    EXPLORER = "explorer"
+    CHAMPION = "champion"
+    MENTOR = "mentor"
+    SCHOLAR = "scholar"
+    HISTORIAN = "historian"
+    SCIENTIST = "scientist"
+    PILGRIM = "pilgrim"
 
 
 class Achievement:
@@ -106,6 +114,70 @@ class ScoringSystem:
                 icon="📚",
                 xp_reward=400,
                 condition={"type": "daily_streak", "value": 7}
+            ),
+            AchievementType.CATEGORY_EXPERT.value: Achievement(
+                id="category_expert",
+                name="Expert de Catégorie",
+                description="Maîtrisez une catégorie spécifique",
+                icon="🎯",
+                xp_reward=350,
+                condition={"type": "category_mastery", "value": 100}
+            ),
+            AchievementType.EXPLORER.value: Achievement(
+                id="explorer",
+                name="Explorateur",
+                description="Jouez dans toutes les catégories",
+                icon="🧭",
+                xp_reward=250,
+                condition={"type": "all_categories", "value": 4}
+            ),
+            AchievementType.CHAMPION.value: Achievement(
+                id="champion",
+                name="Champion",
+                description="Gagnez 10 matchs multijoueurs",
+                icon="👑",
+                xp_reward=600,
+                condition={"type": "multiplayer_wins", "value": 10}
+            ),
+            AchievementType.MENTOR.value: Achievement(
+                id="mentor",
+                name="Mentor",
+                description="Aidez 5 nouveaux joueurs",
+                icon="🤝",
+                xp_reward=450,
+                condition={"type": "mentor_help", "value": 5}
+            ),
+            AchievementType.SCHOLAR.value: Achievement(
+                id="scholar",
+                name="Érudit",
+                description="Répondez correctement à 500 questions",
+                icon="📖",
+                xp_reward=800,
+                condition={"type": "total_correct", "value": 500}
+            ),
+            AchievementType.HISTORIAN.value: Achievement(
+                id="historian",
+                name="Historien",
+                description="Maîtrisez la catégorie Histoire",
+                icon="🏛️",
+                xp_reward=500,
+                condition={"type": "category_expert", "category": "history", "value": 50}
+            ),
+            AchievementType.SCIENTIST.value: Achievement(
+                id="scientist",
+                name="Scientifique",
+                description="Maîtrisez la catégorie Sciences",
+                icon="🔬",
+                xp_reward=500,
+                condition={"type": "category_expert", "category": "sciences", "value": 50}
+            ),
+            AchievementType.PILGRIM.value: Achievement(
+                id="pilgrim",
+                name="Pèlerin",
+                description="Maîtrisez la catégorie Patrimoine",
+                icon="🕌",
+                xp_reward=500,
+                condition={"type": "category_expert", "category": "heritage", "value": 50}
             )
         }
     

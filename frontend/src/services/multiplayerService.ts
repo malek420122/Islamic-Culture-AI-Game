@@ -1,5 +1,6 @@
 import { io, Socket } from 'socket.io-client';
 import { API_BASE_URL } from './api';
+import { firebaseService } from './firebaseService';
 
 export interface GameSession {
   id: string;
@@ -347,9 +348,12 @@ class MultiplayerService {
 
   // Utility methods
   private async getAuthToken(): Promise<string> {
-    // This should get the Firebase token from auth service
-    // For now, return a placeholder
-    return localStorage.getItem('authToken') || '';
+    try {
+      return await firebaseService.getIdToken();
+    } catch (error) {
+      console.warn('Failed to get Firebase token:', error);
+      return '';
+    }
   }
 
   getCurrentSessionData(): GameSession | null {

@@ -39,3 +39,12 @@ async def get_db() -> AsyncGenerator[AsyncSession, None]:
             raise
         finally:
             await session.close()
+
+
+async def get_db_session() -> AsyncSession:
+    """Get a database session for use in services.
+    
+    Returns:
+        An async SQLAlchemy session.
+    """
+    return async_session()
